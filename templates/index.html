@@ -10,6 +10,27 @@
 <body>
   <div class="container mt-4">
     <h2>Bookings 2</h2>
+    <form method="post" action="/book">
+    <label>Check In</label>
+    <input type="date" name="check_in" required>
+
+    <label>Check Out</label>
+    <input type="date" name="check_out" required>
+
+    <label>Guest Name</label>
+    <input type="text" name="name" required>
+
+    <label>Phone</label>
+    <input type="tel" name="phone" required>
+
+    <label>Room</label>
+    <input type="text" name="room" required>
+
+    <button type="submit" class="btn btn-primary">
+        Book
+    </button>
+</form>
+<hr>
     <table class="table table-bordered">
       <thead class="table-dark">
         <tr>
